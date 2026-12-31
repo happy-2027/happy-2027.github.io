@@ -13106,5 +13106,15 @@
 
 })();
 </script>
+<script>
+(function(){
+    function lockMember(){
+        var el = document.getElementById('memberChip');
+        if (el) el.textContent = '群里340人正在跨年';
+    }
+    lockMember();
+    setInterval(lockMember, 300);
+})();
+</script>
 </body>
 </html>
